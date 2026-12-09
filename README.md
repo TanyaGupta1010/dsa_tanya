@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2097-valid-arrangement-of-pairs](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/TanyaGupta1010/dsa_tanya/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2326-spiral-matrix-iv](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2326-spiral-matrix-iv/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/TanyaGupta1010/dsa_tanya/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -369,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/TanyaGupta1010/dsa_tanya/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1357-apply-discount-every-n-orders](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/1443-minimum-time-to-collect-all-apples-in-a-tree/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/TanyaGupta1010/dsa_tanya/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/TanyaGupta1010/dsa_tanya/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -1043,4 +1046,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/2301-match-substring-after-replacement/) | Hard |
 <!---LeetCode Topics End-->
