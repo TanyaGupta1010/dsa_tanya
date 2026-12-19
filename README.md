@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0015-3sum/) | Medium |
+| [0027-remove-element](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0027-remove-element/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0035-search-insert-position/) | Easy |
@@ -580,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0015-3sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [0027-remove-element](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0027-remove-element/) | Easy |
 | [0061-rotate-list](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0088-merge-sorted-array/) | Easy |
