@@ -19,11 +19,13 @@ public:
             fast = fast -> next;
             n--;
         }
-        while(fast -> next != nullptr){
+        while(fast != nullptr && fast -> next != nullptr){
             slow = slow -> next;
             fast = fast -> next;
         }
-        slow -> next = slow -> next -> next;
+        ListNode* del = slow -> next;
+        slow -> next = del -> next;
+        del -> next = nullptr;
         return dummy -> next;
     }
 };
