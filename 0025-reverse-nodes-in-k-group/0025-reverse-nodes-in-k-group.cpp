@@ -13,22 +13,21 @@ public:
     ListNode* reverseKGroup(ListNode* head, int k) {
         ListNode* temp = head;
         for(int i = 0; i < k; i++){
-            if(temp == nullptr)
-                return head;
-            temp = temp->next;
+            if(temp == nullptr) return head;
+            temp = temp -> next;
         }
-        ListNode* forward = nullptr;
-        ListNode* curr = head;
+        ListNode* next = nullptr;
         ListNode* prev = nullptr;
-        int cnt = 0;
-        while(curr != nullptr && cnt < k){
-            forward = curr -> next;
+        ListNode* curr = head;
+        int n = k;
+        while(curr && k > 0){
+            next = curr -> next;
             curr -> next = prev;
             prev = curr;
-            curr = forward;
-            cnt++;
+            curr = next;
+            k--;
         }
-        if(forward != nullptr) head ->next = reverseKGroup(forward,k);
+        if(next) head -> next = reverseKGroup(next, n);
         return prev;
     }
 };
