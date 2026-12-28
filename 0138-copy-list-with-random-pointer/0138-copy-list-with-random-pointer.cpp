@@ -17,30 +17,19 @@ public:
 class Solution {
 public:
     Node* copyRandomList(Node* head) {
-
-        if (head == nullptr)
-            return nullptr;
-
-        unordered_map<Node*, Node*> mp;
-
-        // Step 1: Create copies of all nodes
+        if(head == nullptr) return head;
+        unordered_map<Node*, Node*> map;
         Node* curr = head;
-
-        while (curr != nullptr) {
-            mp[curr] = new Node(curr->val);
-            curr = curr->next;
+        while(curr){
+            map[curr] = new Node(curr -> val);
+            curr = curr -> next;
         }
-
-        // Step 2: Connect next and random pointers
         curr = head;
-
-        while (curr != nullptr) {
-            mp[curr]->next = mp[curr->next];
-            mp[curr]->random = mp[curr->random];
-
-            curr = curr->next;
+        while(curr){
+            map[curr]->next = map[curr->next];
+            map[curr]->random = map[curr->random];
+            curr = curr -> next;
         }
-
-        return mp[head];
+        return map[head];
     }
 };
