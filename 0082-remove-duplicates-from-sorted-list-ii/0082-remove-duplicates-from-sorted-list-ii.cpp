@@ -11,32 +11,23 @@
 class Solution {
 public:
     ListNode* deleteDuplicates(ListNode* head) {
-        ListNode dummy(0);
-        dummy.next = head;
-
-        ListNode* prev = &dummy;
+        ListNode* dummy = new ListNode(0);
+        dummy -> next = head;
+        ListNode* prev = dummy;
         ListNode* curr = head;
-
-        while (curr != nullptr) {
-            // Check if current value has duplicates
-            if (curr->next != nullptr && curr->val == curr->next->val) {
-                // Skip all nodes having the duplicate value
-                while (curr->next != nullptr &&
-                       curr->val == curr->next->val) {
-                    curr = curr->next;
+        while(curr){
+            if(curr -> next != nullptr && curr -> val == curr -> next -> val){
+                while(curr -> next && curr -> val == curr -> next -> val){
+                    curr = curr -> next;
                 }
-
-                // Remove the entire duplicate sequence
-                prev->next = curr->next;
-            } 
-            else {
-                // Current node is unique
-                prev = prev->next;
+                prev -> next = curr -> next;
+                curr = prev -> next;
             }
-
-            curr = curr->next;
+            else{
+                prev = prev -> next;
+                curr = prev -> next;
+            }
         }
-
-        return dummy.next;
+        return dummy -> next;
     }
 };
