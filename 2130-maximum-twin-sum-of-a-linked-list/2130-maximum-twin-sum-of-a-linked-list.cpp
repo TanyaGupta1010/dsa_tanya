@@ -13,26 +13,32 @@ public:
     int pairSum(ListNode* head) {
         ListNode* slow = head;
         ListNode* fast = head;
-        while(fast && fast -> next){
+        ListNode* prev = nullptr;
+        while(fast != nullptr && fast -> next != nullptr){
+            prev = slow;
             slow = slow -> next;
             fast = fast -> next -> next;
         }
+        prev -> next = nullptr;
+        ListNode* second = reverse(slow);
+        ListNode* first = head;
+        int ans = 0;
+        while(second){
+            ans = max(ans, second -> val + first -> val);
+            first = first -> next;
+            second = second -> next;
+        }
+        return ans;
+    }
+    ListNode* reverse(ListNode* head){
         ListNode* prev = nullptr;
-        ListNode* curr = slow;
+        ListNode* curr = head;
         while(curr){
             ListNode* next = curr -> next;
             curr -> next = prev;
             prev = curr;
             curr = next;
         }
-        ListNode* first = head;
-        ListNode* second = prev;
-        int ans = 0;
-        while(second){
-            ans = max(ans, first -> val + second -> val);
-            first = first -> next;
-            second = second -> next;
-        }
-        return ans;
+        return prev;
     }
 };
