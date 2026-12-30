@@ -14,7 +14,7 @@ public:
         ListNode* dummy = new ListNode(0);
         ListNode* temp = dummy;
         while (list1 && list2) {
-            if (list1->val <= list2->val) {
+            if (list1->val <= list2 -> val) {
                 temp->next = list1;
                 temp = temp->next;
                 list1 = list1->next;
