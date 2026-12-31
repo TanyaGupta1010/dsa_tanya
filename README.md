@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0695-max-area-of-island](https://github.com/TanyaGupta1010/dsa_tanya/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0704-binary-search/) | Easy |
+| [0735-asteroid-collision](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/TanyaGupta1010/dsa_tanya/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0766-toeplitz-matrix](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0766-toeplitz-matrix/) | Easy |
@@ -465,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0496-next-greater-element-i](https://github.com/TanyaGupta1010/dsa_tanya/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/TanyaGupta1010/dsa_tanya/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/TanyaGupta1010/dsa_tanya/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0856-score-of-parentheses/) | Medium |
 | [0901-online-stock-span](https://github.com/TanyaGupta1010/dsa_tanya/tree/master/0901-online-stock-span) |
@@ -664,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0043-multiply-strings/) | Medium |
 | [0258-add-digits](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0258-add-digits/) | Easy |
+| [0735-asteroid-collision](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0735-asteroid-collision/) | Medium |
 | [0867-transpose-matrix](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0867-transpose-matrix/) | Easy |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
