@@ -18,9 +18,9 @@ public:
             }
         }
         if(s2.empty()) return -1;
-        int x = s2.top();
+        int peek = s2.top();
         s2.pop();
-        return x;
+        return peek;
     }
     
     int peek() {
