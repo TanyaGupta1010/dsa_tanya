@@ -24,8 +24,8 @@ public:
                 sum += l2 -> val;
                 l2 = l2 -> next;
             }
-            ListNode* node = new ListNode (sum % 10);
             carry = sum / 10;
+            ListNode* node = new ListNode (sum % 10);
             temp -> next = node;
             temp = node;
         }
