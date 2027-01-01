@@ -16,10 +16,10 @@ public:
             if(temp == nullptr) return head;
             temp = temp -> next;
         }
-        ListNode* next = nullptr;
+        int n = k;
         ListNode* prev = nullptr;
         ListNode* curr = head;
-        int n = k;
+        ListNode* next = nullptr;
         while(curr && k > 0){
             next = curr -> next;
             curr -> next = prev;
