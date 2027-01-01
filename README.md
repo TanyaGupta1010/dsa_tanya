@@ -754,6 +754,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
+| [0278-first-bad-version](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0278-first-bad-version/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/TanyaGupta1010/dsa_tanya/tree/master/0349-intersection-of-two-arrays) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0400-nth-digit](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0400-nth-digit/) | Medium |
@@ -1164,4 +1165,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0146-lru-cache/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/TanyaGupta1010/dsa_tanya/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
