@@ -9,8 +9,6 @@
 class Solution {
 public:
     bool hasCycle(ListNode* head) {
-        if (head == nullptr)
-            return false;
         ListNode* slow = head;
         ListNode* fast = head;
         while (fast != nullptr && fast->next != nullptr) {
