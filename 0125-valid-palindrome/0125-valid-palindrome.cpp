@@ -1,17 +1,19 @@
 class Solution {
 public:
-    bool isPalindrome(string s) { 
-        return solve(s, 0, s.size() - 1); 
-    }
-    bool solve(string& s, int i, int j) {
-        if (i > j)
-            return true;
-        while (i < j && !isalnum(s[i]))
-            i++;
-        while (i < j && !isalnum(s[j]))
-            j--;
-        if (tolower(s[i]) != tolower(s[j]))
-            return false;
-        return solve(s, i + 1, j - 1);
+    bool isPalindrome(string s) {
+        int n = s.size();
+        int left = 0;
+        int right = n - 1;
+        while (left < right) {
+            while (left < right && !isalnum(s[left]))
+                left++;
+            while (left < right && !isalnum(s[right]))
+                right--;
+            if (tolower(s[left]) != tolower(s[right]))
+                return false;
+            left++;
+            right--;
+        }
+        return true;
     }
 };
